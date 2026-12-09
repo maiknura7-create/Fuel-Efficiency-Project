@@ -1,0 +1,25 @@
+CSS 330 — Hybrid fuel efficiency in Power BI
+
+Open the report
+1. Extract this ZIP into a short folder path on Windows. Keep the .Report and .SemanticModel folders next to FuelEfficiency.pbip.
+2. In a current version of Power BI Desktop, open FuelEfficiency.pbip. On first open, select Home > Refresh to load the embedded ratings into the model cache.
+3. For a single file to submit or share, select File > Save As and choose Power BI Desktop (*.pbix).
+
+The data comes from the notebook and is embedded in the project. No local CSV connection or credentials are needed for refresh.
+
+Explore
+• Overview shows four KPIs, savings by driving condition and model year, and median fuel use by vehicle class.
+• Vehicle detail shows model-family savings and the individual matched groups.
+• Vehicle class, model year, drivetrain, and drive cycle selections carry across both pages. The driving-condition chart displays all three cycles.
+
+Check the first refresh
+With all vehicle filters clear and Combined selected, the KPI cards should read 2.89 L/100 km saved, 34.4% saved, 62 matched groups, and 13 vehicle families. Changing the drive cycle to City should show 3.91 L/100 km saved. Highway should show 1.59 L/100 km saved.
+
+Method
+Each group matches a model family, model year, and drivetrain. The notebook compares automatic gasoline-only and conventional hybrid vehicles found in both ratings catalogs. Each group counts once in the headline statistics. Results describe published test-cycle ratings.
+
+Sources
+U.S. EPA/DOE vehicle fuel economy data
+https://www.fueleconomy.gov/feg/download.shtml
+Natural Resources Canada 2015–2024 fuel consumption ratings
+https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/c98b9dc8-b23f-4cd8-8b19-e892da1e4688
